@@ -9,6 +9,14 @@
 
 </details>
 
+<details>
+<summary>4월</summary>
+
+
+* [4월 첫째주 화요일 회의(2024/04/02)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98(2024-04-02))
+
+</details>
+
 ---
 
 # Computer Science
