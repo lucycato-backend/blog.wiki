@@ -9,5 +9,15 @@
 
 </details>
 
+---
 
 # Computer Science
+
+<details>
+<summary>DB</summary>
+
+* [쿼리 최적화 확인하기](https://github.com/lucycato-backend/blog/wiki/%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+
+</details>
+
+---
