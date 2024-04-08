@@ -6,7 +6,7 @@
 
 ---
 
-** Team Lucycato Vision**
+**Team Lucycato Vision**
 
 * 탁월한 기준에 근거한 코드를 작성하는 본질적인 실력향상
 * 탁월한 기준과 안목의 초석이 되는 CS 학습
@@ -15,7 +15,7 @@
 
 ---
 
-** Team Lucycato DNA **
+**Team Lucycato DNA**
 
 * 열정
 
