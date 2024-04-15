@@ -28,6 +28,7 @@
 <summary>OX Quiz</summary>
 
 * [4월 1주 차 OX 문제 (2024/04/06)](https://github.com/lucycato-backend/Computer-Science-O-X-Quiz/blob/main/%EC%A3%BC%EC%B0%A8%EB%B3%84%20%EB%AC%B8%EC%A0%9C/1%EC%A3%BC%EC%B0%A8.md)
+* [4월 2주 차 OX 문제 (2024/04/13)](https://github.com/lucycato-backend/Computer-Science-O-X-Quiz/blob/main/%EC%A3%BC%EC%B0%A8%EB%B3%84%20%EB%AC%B8%EC%A0%9C/2%EC%A3%BC%EC%B0%A8.md)
 
 </details>
 
