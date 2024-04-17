@@ -4,8 +4,8 @@
 <summary>3월</summary>
 
 
-* [3월 4째주 화요일 회의(2024/3/26)](https://github.com/lucycato-backend/blog/wiki/3%EC%9B%94-4%EC%A7%B8%EC%A3%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98(2024-3-26))
-* [3월 4째주 토요일 스터디(2024/3/30)](https://github.com/lucycato-backend/blog/wiki/3%EC%9B%94-4%EC%A7%B8%EC%A3%BC--%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94(2024-3-30))
+* [스터디 방향성 회의(2024/3/26)](https://github.com/lucycato-backend/blog/wiki/3%EC%9B%94-4%EC%A7%B8%EC%A3%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98(2024-3-26))
+* [핵사고날 실습 스터디(2024/3/30)](https://github.com/lucycato-backend/blog/wiki/3%EC%9B%94-4%EC%A7%B8%EC%A3%BC--%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94(2024-3-30))
 
 </details>
 
@@ -13,10 +13,10 @@
 <summary>4월</summary>
 
 
-* [4월 첫째주 화요일 회의(2024/04/02)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98(2024-04-02))
-* [4월 첫째주 토요일 스터디(2024/04/06)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94(2024-04-06))
-* [4월 2주 차 화요일 회의 (2024-04-09)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-2%EC%A3%BC-%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98-(2024%E2%80%9004%E2%80%9009))
-* [4월 2주 차 토요일 스터디 (2024-04-13)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-2%EC%A3%BC-%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94-(2024%E2%80%9004%E2%80%9013))
+* [프로잭트 진행 방향성 회의(2024/04/02)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98(2024-04-02))
+* [CS, 핵사고날 리마인트 스터디(2024/04/06)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94(2024-04-06))
+* [추가공부할것 회의(2024-04-09)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-2%EC%A3%BC-%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98-(2024%E2%80%9004%E2%80%9009))
+* [CS, 도커기술 스터디(2024-04-13)](https://github.com/lucycato-backend/blog/wiki/4%EC%9B%94-2%EC%A3%BC-%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94-(2024%E2%80%9004%E2%80%9013))
 
 </details>
 
