@@ -1,7 +1,5 @@
 # [Home](https://github.com/lucycato-backend/blog/wiki)
 
----
-
 # Activity
 
 <details>
