@@ -36,6 +36,7 @@
 * [WebFlux, 도커 (2024-05-11)](https://github.com/lucycato-backend/blog/wiki/5%EC%9B%94-2%EC%A3%BC-%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94-(2024%E2%80%9005%E2%80%9011))
 
 * [전략, 엔드포인트 (2024-05-18)](https://github.com/lucycato-backend/blog/wiki/5%EC%9B%94-3%EC%A3%BC-%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94-(2024%E2%80%9005%E2%80%9018))
+* [CQRS, 엔드포인트 (2024-05-25](https://github.com/lucycato-backend/blog/wiki/5%EC%9B%94-4%EC%A3%BC-%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%84%B0%EB%94%94-(2024%E2%80%9005%E2%80%9025))
 
 </details>
 
